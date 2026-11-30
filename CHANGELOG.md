@@ -1,6 +1,12 @@
 # Changelog
 ## Unreleased
+## Deploy notes
+```
+```
+
+## 2.34.0 (2026-11-30)
 - [DGS-663] LEKP 1.0 - New step: Opvolgmoment 2027- #149⁠
+- [DGS-724] LEKP 1.0 - Opvolgmoment 2027 - Activate step on 1 December
 ## Deploy notes
 ```
 drc up -d
